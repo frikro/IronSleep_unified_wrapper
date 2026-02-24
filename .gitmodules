@@ -1,0 +1,20 @@
+[submodule "external/image-reconstruction"]
+	path = external/image-reconstruction
+	url = git@gitlab.gwdg.de:cbs-neurophy/image-reconstruction.git
+	branch = WIP_romeoPhaseUnwrapping
+[submodule "external/MPM_bidsification"]
+	path = external/MPM_bidsification
+	url = git@github.com:IronSleep/MPM_bidsification.git
+[submodule "external/loraks_reconstruction"]
+	path = external/loraks_reconstruction
+	url = https://github.com/nkuegler/loraks_reconstruction.git
+[submodule "external/nogradwarp"]
+	path = external/nogradwarp
+	url = git@gitlab.gwdg.de:cbs-neurophy/nogradwarp
+[submodule "external/gradient-nonlinearity-correction"]
+	path = external/gradient-nonlinearity-correction
+	url = git@gitlab.gwdg.de:cbs-neurophy/gradient-nonlinearity-correction-scripts.git
+	branch = main
+[submodule "external/dcm2niix"]
+	path = external/dcm2niix
+	url = git@github.com:rordenlab/dcm2niix.git
