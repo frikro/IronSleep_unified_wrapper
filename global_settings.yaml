@@ -1,0 +1,17 @@
+project:
+  name: ironsleep
+  dataset_id: ironsleep_leipzig
+dataset_structure:
+  root_directory: '/data/pt_02262/data/temp/krohn_test_wrapper/'
+  subject_filter_nii: '*/MRI'
+  dcm_structure: 'subject/session/nii'
+  raw_structure: 'subject/session/dcm'
+file_paths:
+  spm_path:
+  hmri_toolbox_path:
+subprocess_specific_properties:
+  nii_to_dcm:
+    exclusion_string: 'noddi'
+    run_bidsification_from_nii: 0
+    path_to_nii_bids: ''
+    run_dicom_conversion: 1
